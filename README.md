@@ -1,0 +1,1 @@
+A beginner-friendly full-stack project featuring a styled landing page with a contact form (HTML + CSS + JS) connected to a Spring Boot (Java) backend. Submitted form data — name, email, and message — is received via a REST API and printed to the server console. Includes input validation, CORS configuration, and a global exception handler. No database required.
